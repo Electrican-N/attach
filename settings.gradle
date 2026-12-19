@@ -23,11 +23,13 @@ include 'credentials'
 include 'device'
 include 'dialer'
 include 'display'
+include 'file-chooser'
 include 'in-app-billing'
 include 'keyboard'
 include 'lifecycle'
 include 'local-notifications'
 include 'magnetometer'
+include 'open'
 include 'orientation'
 include 'pictures'
 include 'position'
@@ -42,6 +44,7 @@ include 'version'
 include 'vibration'
 include 'video'
 include 'util'
+
 
 project(':accelerometer').projectDir           = file('modules/accelerometer')
 project(':audio').projectDir                   = file('modules/audio')
@@ -58,11 +61,13 @@ project(':credentials').projectDir             = file('modules/credentials')
 project(':device').projectDir                  = file('modules/device')
 project(':dialer').projectDir                  = file('modules/dialer')
 project(':display').projectDir                 = file('modules/display')
+project(':file-chooser').projectDir	       = file('modules/file-chooser')
 project(':in-app-billing').projectDir          = file('modules/in-app-billing')
 project(':keyboard').projectDir                = file('modules/keyboard')
 project(':lifecycle').projectDir               = file('modules/lifecycle')
 project(':local-notifications').projectDir     = file('modules/local-notifications')
 project(':magnetometer').projectDir            = file('modules/magnetometer')
+project(':open').projectDir		       = file('modules/open')
 project(':orientation').projectDir             = file('modules/orientation')
 project(':pictures').projectDir                = file('modules/pictures')
 project(':position').projectDir                = file('modules/position')
